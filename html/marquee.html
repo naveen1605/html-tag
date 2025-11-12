@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marquee Tag</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .main {
+      text-align: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: white;
+      font-size: 36px;
+      margin-bottom: 40px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .marq {
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      margin: 20px;
+    }
+
+    .M1 {
+      font-size: 36px;
+      font-weight: bold;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      padding-bottom: 15px;
+    }
+
+    .M2 {
+      font-size: 18px;
+      color: #555;
+      margin-top: 15px;
+    }
+
+    marquee {
+      background: linear-gradient(90deg, #f8f9ff 0%, #fff5f8 100%);
+      padding: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+    <div class="main">
+        <h2>Marquee Tag Example</h2>
+        <marquee class="marq" bgcolor="transparent" 
+                 direction="left" loop="">
+            <div class="M1">
+                WELCOME TO MARQUEE PAGE
+            </div>
+            <div class="M2">
+                This is an example for Marquee tag with css to move right to left
+            </div>
+        </marquee>
+    </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>List and Menu Tags</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: white;
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    section {
+      background-color: white;
+      padding: 30px;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #764ba2;
+      font-size: 24px;
+      border-bottom: 3px solid #667eea;
+      padding-bottom: 10px;
+      margin: 25px 0 15px 0;
+    }
+
+    code {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-family: 'Courier New', monospace;
+    }
+
+    p {
+      line-height: 1.8;
+      color: #333;
+      font-size: 16px;
+      background: #f8f9ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+
+    ul, ol, menu {
+      background: #f8f9ff;
+      padding: 20px 40px;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    li {
+      margin: 8px 0;
+      color: #333;
+      font-size: 16px;
+    }
+
+    dl {
+      background: #f8f9ff;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    dt {
+      font-weight: bold;
+      color: #667eea;
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    dd {
+      margin-left: 30px;
+      color: #555;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h2>List and Menu Tags Example</h2>
+
+  <section>
+    <h2>LI TAG (with UL)</h2>
+    <ul>
+      <li>Apple</li>
+      <li>Banana</li>
+    </ul>
+    <p>The <code>&lt;li&gt;</code> tag defines list items inside <code>&lt;ul&gt;</code> or <code>&lt;ol&gt;</code>.</p>
+
+    <h2>DL, DT, and DD TAGS</h2>
+    <dl>
+      <dt>HTML</dt>
+      <dd>Standard language for creating web pages.</dd>
+      <dt>CSS</dt>
+      <dd>Used for styling HTML elements.</dd>
+    </dl>
+    <p><code>&lt;dl&gt;</code> creates a description list, <code>&lt;dt&gt;</code> is a term, <code>&lt;dd&gt;</code> is the description.</p>
+
+    <h2>MENU TAG</h2>
+    <menu>
+      <li>Open</li>
+      <li>Save</li>
+    </menu>
+    <p>The <code>&lt;menu&gt;</code> tag defines a list/menu of commands (rarely used today).</p>
+  </section>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formatting Tags</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: white;
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    section {
+      background-color: white;
+      padding: 30px;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #764ba2;
+      font-size: 20px;
+      border-bottom: 3px solid #667eea;
+      padding-bottom: 10px;
+      margin: 25px 0 15px 0;
+    }
+
+    code {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-family: 'Courier New', monospace;
+    }
+
+    p {
+      line-height: 1.8;
+      color: #333;
+      font-size: 16px;
+      background: #f8f9ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+
+    center {
+      background: #f8f9ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+
+    b {
+      color: #764ba2;
+    }
+
+    i, em {
+      color: #667eea;
+    }
+  </style>
+</head>
+<body>
+  <h2>Formatting Tags Example</h2>
+
+  <section>
+    <h2>BOLD</h2>    
+    <p><b>This text is bold.</b></p>
+    
+    <h2>BIG</h2>
+    <p><big>This text is big (not widely used in HTML5).</big></p>
+    
+    <h2>CENTER</h2>
+    <center>This text is centered using <code>&lt;center&gt;</code> tag. (Deprecated in HTML5)</center>
+    
+    <h2>ITALIC</h2>
+    <p><i>This text is italic using &lt;i&gt; tag.</i></p>
+    
+    <h2>EM TAG</h2>
+    <p><em>This text is emphasized using &lt;em&gt; tag.</em></p>
+    
+    <h2>FONT</h2>
+    <p>
+      <font face="Courier" size="4" color="blue">
+        This text uses old <code>&lt;font&gt;</code> tag with face, size, and color. (Deprecated)
+      </font>
+    </p>
+  </section>
+</body>
+</html>
